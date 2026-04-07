@@ -7,7 +7,7 @@ try:
     print("Archivo leído correctamente")
     print("Filas:", len(df))
 except Exception as e:
-    print("Error al leer el archivo, carguelo bien:", e)
+    print("Error al leer el archivo:", e)
     exit()
 
 print("Columnas:", df.columns.tolist())
